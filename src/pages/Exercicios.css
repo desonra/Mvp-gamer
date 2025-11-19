@@ -1,0 +1,77 @@
+.exercicios-page {
+  min-height: calc(100vh - 100px);
+  background: #FFFFFF;
+}
+
+.exercicios-page h2 {
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--dark-color);
+}
+
+.exercicio-card {
+  transition: all 0.3s ease;
+  border-top: 5px solid var(--primary-color);
+}
+
+.exercicio-card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 8px 8px 0 rgba(220, 20, 60, 0.2) !important;
+  border-top-color: var(--dark-color);
+}
+
+.exercicios-page .nav-tabs {
+  border-bottom: 3px solid var(--dark-color);
+}
+
+.exercicios-page .nav-tabs .nav-link {
+  color: var(--dark-color);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border: none;
+  border-radius: 0;
+  position: relative;
+  padding: 1rem 1.5rem;
+}
+
+.exercicios-page .nav-tabs .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background-color: var(--primary-color);
+  transition: width 0.3s ease;
+}
+
+.exercicios-page .nav-tabs .nav-link:hover::after {
+  width: 100%;
+}
+
+.exercicios-page .nav-tabs .nav-link.active {
+  color: var(--primary-color);
+  font-weight: 700;
+  background-color: transparent;
+  border: none;
+}
+
+.exercicios-page .nav-tabs .nav-link.active::after {
+  width: 100%;
+}
+
+.exercicios-page .progress {
+  height: 30px;
+  border: 2px solid var(--dark-color);
+  border-radius: 0;
+  background-color: #FFFFFF;
+}
+
+.exercicios-page .progress-bar {
+  background-color: var(--primary-color);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+

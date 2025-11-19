@@ -1,0 +1,108 @@
+.navbar-custom {
+  box-shadow: 0 4px 0 var(--primary-color);
+  background-color: var(--dark-color) !important;
+  border-bottom: 3px solid var(--primary-color);
+}
+
+.navbar-custom .navbar-brand {
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 1.5rem;
+  color: #FFFFFF !important;
+  transition: all 0.3s ease;
+}
+
+.navbar-logo {
+  height: 40px;
+  margin-right: 12px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  filter: brightness(1);
+  box-shadow: 0 2px 8px rgba(220, 20, 60, 0.3);
+}
+
+.navbar-custom .navbar-brand:hover {
+  color: var(--primary-color) !important;
+  transform: scale(1.05);
+}
+
+.navbar-custom .navbar-brand:hover .navbar-logo {
+  filter: brightness(1.2);
+  transform: scale(1.1) rotate(5deg);
+  box-shadow: 0 4px 12px rgba(220, 20, 60, 0.5);
+}
+
+.navbar-custom .nav-link {
+  color: #FFFFFF !important;
+  transition: all 0.3s ease;
+  padding: 0.5rem 1rem;
+  border-radius: 0;
+  margin: 0 0.3rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  position: relative;
+}
+
+.navbar-custom .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 3px;
+  background-color: var(--primary-color);
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.navbar-custom .nav-link:hover {
+  color: var(--primary-color) !important;
+}
+
+.navbar-custom .nav-link:hover::after {
+  width: 80%;
+}
+
+.navbar-custom .nav-link.active {
+  color: var(--primary-color) !important;
+  font-weight: 700;
+}
+
+.navbar-custom .nav-link.active::after {
+  width: 80%;
+}
+
+.navbar-custom .text-danger {
+  color: var(--primary-color) !important;
+  font-weight: 700;
+}
+
+.navbar-toggler {
+  border: 2px solid var(--primary-color) !important;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(220, 20, 60, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+@media (max-width: 991px) {
+  .navbar-custom .nav-link {
+    margin: 0.3rem 0;
+    border-left: 3px solid transparent;
+    padding-left: 1rem;
+  }
+
+  .navbar-custom .nav-link:hover,
+  .navbar-custom .nav-link.active {
+    border-left-color: var(--primary-color);
+    background-color: rgba(220, 20, 60, 0.1);
+  }
+
+  .navbar-custom .nav-link::after {
+    display: none;
+  }
+}
+

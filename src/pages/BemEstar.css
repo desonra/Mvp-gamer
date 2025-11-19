@@ -1,0 +1,74 @@
+.bem-estar-page {
+  min-height: calc(100vh - 100px);
+  background: #FFFFFF;
+}
+
+.bem-estar-page h2 {
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--dark-color);
+}
+
+.habito-card {
+  transition: all 0.3s ease;
+  border: 2px solid var(--dark-color);
+  border-radius: 0;
+  box-shadow: 5px 5px 0 rgba(220, 20, 60, 0.2);
+}
+
+.habito-card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 8px 8px 0 rgba(220, 20, 60, 0.3);
+  border-color: var(--primary-color);
+}
+
+.habito-info p {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+}
+
+.bem-estar-page .accordion {
+  border: 2px solid var(--dark-color);
+}
+
+.bem-estar-page .accordion-item {
+  border: none;
+  border-bottom: 2px solid var(--dark-color);
+  border-radius: 0;
+}
+
+.bem-estar-page .accordion-item:last-child {
+  border-bottom: none;
+}
+
+.bem-estar-page .accordion-button {
+  background-color: #FFFFFF;
+  color: var(--dark-color);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-radius: 0;
+  padding: 1rem 1.5rem;
+}
+
+.bem-estar-page .accordion-button:not(.collapsed) {
+  background-color: var(--primary-color);
+  color: #FFFFFF;
+  box-shadow: none;
+}
+
+.bem-estar-page .accordion-button:focus {
+  box-shadow: none;
+  border-color: var(--primary-color);
+}
+
+.bem-estar-page .accordion-button::after {
+  filter: brightness(0);
+}
+
+.bem-estar-page .accordion-button:not(.collapsed)::after {
+  filter: brightness(10);
+}
+

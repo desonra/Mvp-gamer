@@ -1,0 +1,64 @@
+.profile-page {
+  min-height: calc(100vh - 100px);
+  background: #FFFFFF;
+}
+
+.profile-page h2 {
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--dark-color);
+}
+
+.profile-info p {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.profile-info strong {
+  color: var(--dark-color);
+  margin-right: 0.5rem;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+}
+
+.profile-page .list-group {
+  border: 2px solid var(--dark-color);
+  border-radius: 0;
+}
+
+.profile-page .list-group-item {
+  border-left: none;
+  border-right: none;
+  border-color: var(--dark-color);
+  padding: 1rem;
+  transition: all 0.3s ease;
+  background-color: #FFFFFF;
+}
+
+.profile-page .list-group-item:hover {
+  background-color: rgba(220, 20, 60, 0.05) !important;
+  padding-left: 1.5rem;
+}
+
+.profile-page .list-group-item:first-child {
+  border-top: none;
+}
+
+.profile-page .bg-light.list-group-item {
+  border-left: 5px solid var(--primary-color);
+  background-color: rgba(220, 20, 60, 0.05) !important;
+}
+
+.profile-page .bg-primary.card {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--deep-red) 100%) !important;
+  border: 3px solid var(--dark-color);
+}
+
+.profile-page .bg-light {
+  background-color: #F5F5F5 !important;
+  border: 2px solid var(--dark-color);
+  padding: 1rem;
+}
+

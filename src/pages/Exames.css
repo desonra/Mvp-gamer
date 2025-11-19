@@ -1,0 +1,75 @@
+.exames-page {
+  min-height: calc(100vh - 100px);
+  background: #FFFFFF;
+}
+
+.exames-page h2 {
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--dark-color);
+}
+
+.exames-page .table {
+  border: 2px solid var(--dark-color);
+}
+
+.exames-page .table thead {
+  background-color: var(--dark-color);
+  color: #FFFFFF;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 0.85rem;
+}
+
+.exames-page .table thead th {
+  border: none;
+  padding: 1rem;
+}
+
+.exames-page .table tbody tr {
+  transition: all 0.3s ease;
+  border-bottom: 1px solid var(--dark-color);
+}
+
+.exames-page .table tbody tr:hover {
+  background-color: rgba(220, 20, 60, 0.05);
+  transform: translateX(5px);
+}
+
+.exames-page .table-warning {
+  animation: pulse 2s infinite;
+  border-left: 5px solid var(--primary-color) !important;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    background-color: rgba(220, 20, 60, 0.05);
+  }
+  50% {
+    background-color: rgba(220, 20, 60, 0.15);
+  }
+}
+
+.exames-page .btn-outline-primary:hover,
+.exames-page .btn-outline-danger:hover {
+  transform: scale(1.1);
+  transition: all 0.2s ease;
+}
+
+.exames-page .modal-header {
+  background-color: var(--dark-color);
+  color: #FFFFFF;
+  border-radius: 0;
+}
+
+.exames-page .modal-header .btn-close {
+  filter: invert(1);
+}
+
+.exames-page .modal-content {
+  border: 3px solid var(--primary-color);
+  border-radius: 0;
+}
+
